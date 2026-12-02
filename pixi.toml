@@ -2,7 +2,7 @@
 authors = ["Simone Massaro <simone.massaro@mone27.net>"]
 channels = ["conda-forge"]
 name = "Bosland_subgridding"
-platforms = ["win-64"]
+platforms = ["win-64", "linux-64", "osx-64"]
 version = "0.1.0"
 
 [tasks]
